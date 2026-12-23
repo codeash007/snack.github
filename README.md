@@ -15,3 +15,7 @@ No verified live demo is available yet.
 ## Author
 
 Created by [Ashish Dubey](https://github.com/codeash007).
+
+## Current status
+
+See [PROJECT_PLAN.md](PROJECT_PLAN.md). The application is not presented as implemented until source and a reproducible run path are committed.
